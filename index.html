@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz Rick and Morty</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-box">
+        <h1>Vivo ou Morto?</h1>
+        <p>Pontuação: <span id="pontos">0</span></p>
+        <img id="foto-personagem" src="" alt="Personagem">
+        <h2 id="nome-personagem">Carregando...</h2>
+        <div class="botoes">
+            <button onclick="verificarResposta('Alive')">Vivo</button>
+            <button onclick="verificarResposta('Dead')">Morto</button>
+            <button onclick="verificarResposta('unknown')">Desconhecido</button>
+        </div>
+        <p id="mensagem"></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
